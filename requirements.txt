@@ -1,0 +1,14 @@
+torch
+torchvision
+scikit-learn
+pandas
+matplotlib
+seaborn
+pillow
+tqdm
+kagglehub
+onnx
+onnxruntime
+opencv-python
+gradio
+ipykernel
